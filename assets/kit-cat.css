@@ -1,0 +1,56 @@
+/* Article-kind category sites (bin/category_article.py): language modes, top bar, hub layout, English summary block.
+   0 CJK on purpose (English-only pages load it). Language mode = html[data-lang] in en | zh | both (localStorage bml.lang). */
+html[data-lang="en"] .l-zh, html[data-lang="en"] .zh-only { display: none !important; }
+html[data-lang="zh"] .l-en, html[data-lang="zh"] .en-only { display: none !important; }
+html[data-lang="both"] .l-zh::before { content: " · "; opacity: .55; }
+html[data-lang="both"] .cat-card .l-zh::before, html[data-lang="both"] .cat-rel .l-zh::before,
+html[data-lang="both"] .cat-get .l-zh::before, html[data-lang="both"] .lede .l-zh::before,
+html[data-lang="both"] .note .l-zh::before, html[data-lang="both"] .sub .l-zh::before,
+html[data-lang="both"] .cat-foot .l-zh::before, html[data-lang="both"] .bml-next .for .l-zh::before { content: ""; }
+html[data-lang="both"] .cat-card .for .l-zh, html[data-lang="both"] .cat-get .l-zh, html[data-lang="both"] .lede .l-zh,
+html[data-lang="both"] .note .l-zh, html[data-lang="both"] .sub .l-zh, html[data-lang="both"] .cat-rel .for .l-zh,
+html[data-lang="both"] .cat-foot .l-zh, html[data-lang="both"] .bml-next .for .l-zh { display: block; }
+.cat-top { justify-content: space-between; position: sticky; top: 0; z-index: 50; backdrop-filter: blur(6px); background: rgba(250,248,243,.92); color: #222; }
+@media (prefers-color-scheme: dark) { .cat-top { background: rgba(20,22,27,.92); color: #eee; } }
+html[data-theme="light"] .cat-top { background: rgba(250,248,243,.92); color: #222; }
+html[data-theme="dark"] .cat-top { background: rgba(20,22,27,.92); color: #eee; }
+.cat-tools { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }
+.cat-lang { display: inline-flex; border: 1px solid rgba(127,127,127,.45); border-radius: 999px; overflow: hidden; }
+.cat-lang button, .cat-top .theme { font: 600 13px/1 system-ui, sans-serif; padding: 7px 11px; border: 0; background: transparent; color: inherit; cursor: pointer; min-height: 32px; }
+.cat-top .theme { border: 1px solid rgba(127,127,127,.45); border-radius: 999px; }
+.cat-lang button[aria-pressed="true"] { background: #1f3a5f; color: #fff; }
+.cat-lang button:focus-visible, .cat-top .theme:focus-visible, .cat-more button:focus-visible { outline: 3px solid #c58b2a; outline-offset: 2px; }
+/* hub */
+body.cat-hub, .cat-wrap { font: 17px/1.65 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Noto Sans SC", sans-serif; }
+.cat-wrap { max-width: 980px; margin: 0 auto; padding: 1rem 1.1rem 3rem; color: #1d1b18; }
+@media (prefers-color-scheme: dark) { .cat-wrap, .cat-foot { color: #ece6da; } body { background: #121418; } }
+.cat-hero h1 { font-size: clamp(1.7rem, 4.5vw, 2.6rem); line-height: 1.2; margin: 1.2rem 0 .5rem; }
+html[data-lang="both"] .cat-hero h1 .l-zh { display: block; font-size: .7em; opacity: .8; }
+html[data-lang="both"] .cat-hero h1 .l-zh::before { content: ""; }
+.cat-hero .lede { font-size: 1.12rem; max-width: 46em; }
+.cat-hero .note, .cat-wrap .sub { opacity: .8; font-size: .95rem; }
+.cat-wrap h2 { margin: 2.2rem 0 .6rem; font-size: 1.4rem; }
+.cat-q h3 { margin: 1.4rem 0 .5rem; font-size: 1.12rem; }
+.cat-q ol, .cat-rel, .cat-get { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.cat-card, .cat-rel li { border: 1px solid rgba(127,127,127,.3); border-left: 5px solid var(--accent, #1f3a5f); border-radius: 12px; padding: .8rem .9rem; }
+.cat-card a, .cat-rel a { color: inherit; text-decoration: none; }
+.cat-card a:hover b, .cat-rel a:hover b { text-decoration: underline; }
+.cat-card a:focus-visible, .cat-rel a:focus-visible, .cat-wrap a:focus-visible { outline: 3px solid #c58b2a; outline-offset: 2px; }
+.cat-card .by, .cat-card .for, .cat-card .has, .cat-rel .for { display: block; font-size: .92rem; opacity: .85; margin-top: .25rem; }
+.cat-get li { border-radius: 10px; padding: .6rem .8rem; background: rgba(127,127,127,.08); }
+.cat-foot { max-width: 980px; margin: 0 auto; padding: 1rem 1.1rem 2rem; font: 14px/1.5 system-ui, sans-serif; opacity: .8; }
+/* book page: English summary */
+.cat-en { max-width: 46rem; margin: 1.2rem auto 2rem; padding: 1rem 1.2rem 1.2rem; border-left: 5px solid var(--accent, #1f3a5f);
+  border-radius: 12px; background: rgba(127,127,127,.07); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+html[data-lang="both"] .cat-en { margin-bottom: 2.5rem; }
+.cat-en .eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; opacity: .75; margin: 0; }
+.cat-en h1 { font-size: clamp(1.5rem, 4vw, 2.1rem); line-height: 1.2; margin: .3rem 0 .2rem; }
+.cat-en h2 { font-size: 1.05rem; margin: 1.1rem 0 .25rem; }
+.cat-en .by { opacity: .8; margin: 0 0 .6rem; }
+.cat-en audio { width: 100%; }
+.cat-audio { margin: .4rem 0; }
+.cat-audio figcaption { font-size: .92rem; opacity: .85; }
+.cat-more button { font: inherit; font-weight: 600; padding: .35rem .8rem; border-radius: 999px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; }
+main > .bml-next { max-width: 46rem; margin-left: auto; margin-right: auto; }
+/* Same rule as kit-book.css: short or zoomed windows get a top bar that scrolls away instead of covering the page. */
+@media (max-height: 500px) { .cat-top { position: static; } }

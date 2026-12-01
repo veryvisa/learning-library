@@ -1,0 +1,240 @@
+{
+ "version": 1,
+ "books": {
+  "brain-get-started": {
+   "title_en": "Seven Habits of a Brain That Gets Things Done",
+   "title_zh": "超级大脑的七个习惯",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-brain-get-started"
+   ],
+   "audio": [
+    {
+     "ep": "full",
+     "lang": "zh",
+     "title_en": "The whole book in one episode (in Chinese, 22 min)",
+     "title_zh": "一集讲清这本书（22 分钟）",
+     "bytes": 8261518,
+     "url": "https://veryvisa.github.io/lrn-audio-brain-get-started/zh/full.m4a"
+    }
+   ],
+   "old_page": "https://alancaread.github.io/books/books/9078/"
+  },
+  "road-to-the-future": {
+   "title_en": "The Road to the Future: Raising Children with Dreams",
+   "title_zh": "通往未来之路",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-road-to-the-future"
+   ],
+   "audio": [
+    {
+     "ep": "full",
+     "lang": "zh",
+     "title_en": "The whole book in one episode (in Chinese, 10 min)",
+     "title_zh": "一集讲清这本书（10 分钟）",
+     "bytes": 3829125,
+     "url": "https://veryvisa.github.io/lrn-audio-road-to-the-future/zh/full.m4a"
+    }
+   ],
+   "old_page": "https://alancaread.github.io/books/books/10503/"
+  },
+  "courage-not-to-discipline": {
+   "title_en": "The Courage Not to Discipline: Parenting with Adler",
+   "title_zh": "不管教的勇气：跟阿德勒学育儿",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-courage-not-to-discipline"
+   ],
+   "audio": [
+    {
+     "ep": "full",
+     "lang": "zh",
+     "title_en": "The whole book in one episode (in Chinese, 14 min)",
+     "title_zh": "一集讲清这本书（14 分钟）",
+     "bytes": 5429384,
+     "url": "https://veryvisa.github.io/lrn-audio-courage-not-to-discipline/zh/full.m4a"
+    }
+   ],
+   "old_page": "https://alancaread.github.io/books/books/6137/"
+  },
+  "be-a-better-dad": {
+   "title_en": "Be a Better Dad Today!",
+   "title_zh": "成就好爸爸",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-be-a-better-dad"
+   ],
+   "audio": [
+    {
+     "ep": "full",
+     "lang": "zh",
+     "title_en": "The whole book in one episode (in Chinese, 22 min)",
+     "title_zh": "一集讲清这本书（22 分钟）",
+     "bytes": 8112986,
+     "url": "https://veryvisa.github.io/lrn-audio-be-a-better-dad/zh/full.m4a"
+    }
+   ],
+   "old_page": "https://alancaread.github.io/books/books/2548/"
+  },
+  "for-the-win": {
+   "title_en": "For the Win: How Game Thinking Can Revolutionize Your Business",
+   "title_zh": "游戏化思维",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-for-the-win"
+   ],
+   "audio": [
+    {
+     "ep": "full",
+     "lang": "zh",
+     "title_en": "The whole book in one episode (in Chinese, 15 min)",
+     "title_zh": "一集讲清这本书（15 分钟）",
+     "bytes": 5501624,
+     "url": "https://veryvisa.github.io/lrn-audio-for-the-win/zh/full.m4a"
+    }
+   ],
+   "old_page": "https://alancaread.github.io/books/books/116/"
+  },
+  "wisdom-paradox": {
+   "title_en": "The Wisdom Paradox: How Your Mind Can Grow Stronger As Your Brain Grows Older",
+   "title_zh": "智慧大脑",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-wisdom-paradox"
+   ],
+   "audio": [
+    {
+     "ep": "full",
+     "lang": "zh",
+     "title_en": "The whole book in one episode (in Chinese, 14 min)",
+     "title_zh": "一集讲清这本书（14 分钟）",
+     "bytes": 5354398,
+     "url": "https://veryvisa.github.io/lrn-audio-wisdom-paradox/zh/full.m4a"
+    }
+   ],
+   "old_page": "https://alancaread.github.io/books/books/10075/"
+  },
+  "nudge": {
+   "title_en": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+   "title_zh": "助推",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-nudge"
+   ],
+   "audio": [
+    {
+     "ep": "full",
+     "lang": "zh",
+     "title_en": "The whole book in one episode (in Chinese, 15 min)",
+     "title_zh": "一集讲清这本书（15 分钟）",
+     "bytes": 5633763,
+     "url": "https://veryvisa.github.io/lrn-audio-nudge/zh/full.m4a"
+    }
+   ],
+   "old_page": "https://alancaread.github.io/books/books/1962/"
+  },
+  "day-in-the-brain": {
+   "title_en": "A Day in the Life of the Brain",
+   "title_zh": "大脑的一天",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-day-in-the-brain"
+   ],
+   "audio": [
+    {
+     "ep": "full",
+     "lang": "zh",
+     "title_en": "The whole book in one episode (in Chinese, 15 min)",
+     "title_zh": "一集讲清这本书（15 分钟）",
+     "bytes": 5448841,
+     "url": "https://veryvisa.github.io/lrn-audio-day-in-the-brain/zh/full.m4a"
+    }
+   ],
+   "old_page": "https://alancaread.github.io/books/books/11073/"
+  },
+  "travel-and-reading": {
+   "title_en": "Travel and Reading",
+   "title_zh": "旅行与读书",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-travel-and-reading"
+   ],
+   "audio": [
+    {
+     "ep": "full",
+     "lang": "zh",
+     "title_en": "The whole book in one episode (in Chinese, 20 min)",
+     "title_zh": "一集讲清这本书（20 分钟）",
+     "bytes": 7561488,
+     "url": "https://veryvisa.github.io/lrn-audio-travel-and-reading/zh/full.m4a"
+    }
+   ],
+   "old_page": "https://alancaread.github.io/books/books/713/"
+  },
+  "fluent-in-3-months": {
+   "title_en": "Fluent in 3 Months",
+   "title_zh": "跟各国人都聊的来",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-fluent-in-3-months"
+   ],
+   "audio": [],
+   "old_page": "https://alancaread.github.io/books/books/1267/"
+  },
+  "stories-of-english": {
+   "title_en": "The Stories of English",
+   "title_zh": "英语的故事",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-stories-of-english"
+   ],
+   "audio": [],
+   "old_page": "https://alancaread.github.io/books/books/1890/"
+  },
+  "visual-notes": {
+   "title_en": "Visual Note-Taking",
+   "title_zh": "视觉笔记术",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-visual-notes"
+   ],
+   "audio": [],
+   "old_page": "https://alancaread.github.io/books/books/8467/"
+  },
+  "plot-and-structure": {
+   "title_en": "Plot & Structure",
+   "title_zh": "这样写出好故事",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-plot-and-structure"
+   ],
+   "audio": [],
+   "old_page": "https://alancaread.github.io/books/books/1442/"
+  },
+  "write-before-writing": {
+   "title_en": "Getting Better at Writing Without Writing",
+   "title_zh": "如何写出一篇好文章",
+   "pdf": {},
+   "pdf_repo": null,
+   "audio_repos": [
+    "veryvisa/lrn-audio-write-before-writing"
+   ],
+   "audio": [],
+   "old_page": "https://alancaread.github.io/books/books/9127/"
+  }
+ }
+}
